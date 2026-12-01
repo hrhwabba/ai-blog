@@ -1,6 +1,6 @@
 # 일상 AI 연구소
 
-실생활에서 바로 쓰는 ChatGPT·AI 활용 가이드 — 실생활 ChatGPT·AI 활용과 도구 비교 블로그.
+실생활에서 바로 쓰는 ChatGPT·AI 활용법과 요금제·도구 비교를 다루는 블로그.
 
 - 사이트: https://ai.hrhw-lv.com/
 - GitHub Pages 주소: https://hrhwabba.github.io/ai-blog/ (커스텀 도메인으로 리디렉션됨)
