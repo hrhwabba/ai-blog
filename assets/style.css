@@ -93,7 +93,7 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em}
   background:var(--surface);border:1px solid var(--line);
   color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.02em;
 }
-.hero h1{font-size:clamp(1.95rem,4.4vw,2.95rem);font-weight:800;margin:0 0 16px;max-width:20em}
+.hero h1{font-size:clamp(1.95rem,4.4vw,2.95rem);font-weight:800;margin:0 0 16px;max-width:20em;text-wrap:balance}
 .hero .lead{font-size:clamp(1rem,1.7vw,1.14rem);color:var(--muted);max-width:44em;margin:0 0 26px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 30px;padding:0}
 .chips li{font-size:.82rem;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted)}
@@ -141,7 +141,7 @@ h1,h2,h3,h4{line-height:1.35;letter-spacing:-0.02em}
 .breadcrumb{font-size:.82rem;color:var(--muted);margin:0 0 16px}
 .breadcrumb a{color:var(--muted)}
 .breadcrumb span{margin:0 6px;opacity:.6}
-.article-head h1{font-size:clamp(1.62rem,3.6vw,2.32rem);font-weight:800;margin:0 0 18px;max-width:24em}
+.article-head h1{font-size:clamp(1.62rem,3.6vw,2.32rem);font-weight:800;margin:0 0 18px;max-width:24em;text-wrap:balance}
 .article-meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--muted);font-size:.85rem;padding-bottom:26px;border-bottom:1px solid var(--line)}
 .article-meta .tag{color:var(--accent);font-weight:650}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:48px;padding:34px 0 72px;align-items:start}
@@ -258,7 +258,7 @@ details.faq .faq-a{margin:12px 0 0;color:var(--fg-soft);font-size:.95rem}
 
 /* ===== page (about / privacy) ===== */
 .page-head{padding:52px 0 8px}
-.page-head h1{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 12px}
+.page-head h1{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 12px;text-wrap:balance}
 .page-head p{color:var(--muted);margin:0;max-width:42em}
 .page-body{padding:28px 0 72px;max-width:760px}
 .page-body h2{font-size:1.25rem;margin:2.2em 0 .6em;padding-bottom:8px;border-bottom:1px solid var(--line)}
