@@ -229,7 +229,7 @@ details.faq .faq-a{margin:12px 0 0;color:var(--fg-soft);font-size:.95rem}
 .ad ins{display:block;margin:0 auto}
 /* 광고가 채워지지 않았을 때 빈 공간이 남지 않도록 처리 (채워진 광고는 그대로 표시) */
 .ad:has(ins[data-ad-status="unfilled"]){display:none}
-.ad:has(ins:not(:has(iframe))){display:none}
+.ad:has(ins:empty){display:none}
 
 /* ===== post list ===== */
 .list{display:grid;gap:16px;list-style:none;padding:0;margin:0}
