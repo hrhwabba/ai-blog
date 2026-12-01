@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hrhwabba.github.io/ai-blog/sitemap.xml
+Sitemap: https://ai.hrhw-lv.com/sitemap.xml
