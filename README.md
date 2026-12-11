@@ -14,6 +14,9 @@ posts/index.html            글 목록
 posts/*.html                개별 글 (본문·표·체크리스트·FAQ)
 about.html                  블로그 소개
 privacy.html                개인정보처리방침 (AdSense 정책 대응)
+terms.html                  이용약관
+disclaimer.html             면책 고지
+contact.html                문의·정정 요청
 ads.txt                     AdSense 승인 확인용
 robots.txt / sitemap.xml    검색엔진 수집
 assets/style.css            공통 스타일 (라이트/다크 모드)
